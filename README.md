@@ -11,7 +11,17 @@ turtle go burrrrrrrrrrrr
 
 please message me if you do try to play/load it, give me knowledge that it loads propaly, also I can help trouble shoot errors on setup if needed
 
-During the creation another English version was made, at current it is probably more stable, a NoNpDrm copy of the game is required
+
+
+https://gbatemp.net/threads/owari-no-seraph-seraph-of-the-end-pcsg00728-english-translation-patch.686402/
+
+## Versions
+
+There are two versions of the game in English, during the creation of my sub another English version was made, a NoNpDrm copy of the game is required for it, though in theory my copy could be a substitute for that (I have not tested that) it is a script which edits the games files
+
+The main differences boil down to that one probably having better translations, (I am aware that mine often misgenders people), mine having a edited things (eg title screen) 
+
+I will not deny that both use ai, though they use it for the full thing, I am dumb enough to spend 2.5 months doing stuff
 
 https://gbatemp.net/threads/owari-no-seraph-seraph-of-the-end-pcsg00728-english-translation-patch.686402/
 
