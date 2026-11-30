@@ -7,10 +7,7 @@ https://vita3k.org/download
 
 https://drive.google.com/drive/folders/11vklgX9aFZlkR2JnBRPTcvlp6vYkkdAT?usp=sharing
 
-turtle go burrrrrrrrrrrr
-
-please message me if you do try to play/load it, give me knowledge that it loads propaly, also I can help trouble shoot errors on setup if needed
-
+please report if any bugs are found I may fix them (even translation ones if they are bad enough)
 
 
 https://gbatemp.net/threads/owari-no-seraph-seraph-of-the-end-pcsg00728-english-translation-patch.686402/
