@@ -13,7 +13,7 @@ please message me if you do try to play/load it, give me knowledge that it loads
 
 During the creation another English version was made, at current it is probably more stable, a NoNpDrm copy of the game is required
 
-https://gbatemp.net/threads/ai-assistance-bundle-for-translating-a-game-with-the-aid-of-ai.686709/#post-10951379
+https://gbatemp.net/threads/owari-no-seraph-seraph-of-the-end-pcsg00728-english-translation-patch.686402/
 
 ## About the game
 
