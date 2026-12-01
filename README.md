@@ -5,8 +5,6 @@ translations may be rough at some points due to limitations, particualy text cho
 
 https://vita3k.org/download
 
-https://drive.google.com/drive/folders/11vklgX9aFZlkR2JnBRPTcvlp6vYkkdAT?usp=sharing
-
 please report if any bugs are found I may fix them (even translation ones if they are bad enough)
 
 [quick start](https://github.com/turtwig12/Seraph-of-the-End-Beginning-of-Destiny---English-Sub/blob/main/README.md#setup)
@@ -23,6 +21,10 @@ The main differences boil down to that one probably having better translations, 
 I will not deny that both use ai, though they use it for the full thing, I am dumb enough to spend 2.5 months doing stuff
 
 https://gbatemp.net/threads/owari-no-seraph-seraph-of-the-end-pcsg00728-english-translation-patch.686402/
+
+Mine:
+https://drive.google.com/drive/folders/11vklgX9aFZlkR2JnBRPTcvlp6vYkkdAT?usp=sharing
+
 
 ## About the game
 
