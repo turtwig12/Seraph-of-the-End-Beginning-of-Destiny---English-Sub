@@ -10,8 +10,6 @@ please report if any bugs are found I may fix them (even translation ones if the
 [quick start](https://github.com/turtwig12/Seraph-of-the-End-Beginning-of-Destiny---English-Sub/blob/main/README.md#setup)
 
 
-https://gbatemp.net/threads/owari-no-seraph-seraph-of-the-end-pcsg00728-english-translation-patch.686402/
-
 ## Versions
 
 There are two versions of the game in English, during the creation of my sub another English version was made, a NoNpDrm copy of the game is required for it, though in theory my copy could be a substitute for that (I have not tested that) it is a script which edits the games files
@@ -23,6 +21,7 @@ I will not deny that both use ai, though they use it for the full thing, I am du
 https://gbatemp.net/threads/owari-no-seraph-seraph-of-the-end-pcsg00728-english-translation-patch.686402/
 
 Mine:
+
 https://drive.google.com/drive/folders/11vklgX9aFZlkR2JnBRPTcvlp6vYkkdAT?usp=sharing
 
 
