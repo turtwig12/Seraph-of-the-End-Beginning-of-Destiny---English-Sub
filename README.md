@@ -9,7 +9,7 @@ https://drive.google.com/drive/folders/11vklgX9aFZlkR2JnBRPTcvlp6vYkkdAT?usp=sha
 
 please report if any bugs are found I may fix them (even translation ones if they are bad enough)
 
-(https://github.com/turtwig12/Seraph-of-the-End-Beginning-of-Destiny---English-Sub/blob/main/README.md#setup)[quick start]
+[https://github.com/turtwig12/Seraph-of-the-End-Beginning-of-Destiny---English-Sub/blob/main/README.md#setup](quick start)
 
 
 https://gbatemp.net/threads/owari-no-seraph-seraph-of-the-end-pcsg00728-english-translation-patch.686402/
