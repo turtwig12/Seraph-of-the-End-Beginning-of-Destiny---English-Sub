@@ -96,6 +96,5 @@ After importing the zip it can be played, compatibility may show up as Unknown, 
 
 ## current stability
 
-As of current [01/12/26 d/m/y] the game has been cleared, And I believe it is stable
-
-https://mega.nz/file/RBQQUaYR#o1yUUpYEc0pRq1Z_ZlCEPhhWOjkNkaSYllCgID8fVf4 (don't use, not up to date, need to update)
+As of current [01/12/26 d/m/y] the game has been cleared, And I believe it is stable, some of the options are still bugged but that seems like a pain to fix as you know what they are meant to say 
+<img width="1280" height="554" alt="image" src="https://github.com/user-attachments/assets/0dc525a1-8391-4dbd-9c7b-4d8ca791a1f4" />
