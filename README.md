@@ -3,6 +3,9 @@ A Fan Sub of the PSVita game Seraph of the End: Beginning of Destiny
 
 translations may be rough at some points due to limitations, particualy text choice
 
+<img width="1195" height="682" alt="image" src="https://github.com/user-attachments/assets/d9d2aed2-ea4c-428c-90cf-ac9f6c5f8400" />
+
+
 https://vita3k.org/download
 
 please report if any bugs are found I may fix them (even translation ones if they are bad enough)
