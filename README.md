@@ -23,6 +23,9 @@ https://gbatemp.net/threads/owari-no-seraph-seraph-of-the-end-pcsg00728-english-
 Mine:
 
 https://drive.google.com/drive/folders/11vklgX9aFZlkR2JnBRPTcvlp6vYkkdAT?usp=sharing
+
+or
+
 https://mega.nz/file/9EpjGL7L#HInCE4iGu2Has8xIqQMlz_Ah-YyT1Gw5pnKVqhL6SyM
 
 
