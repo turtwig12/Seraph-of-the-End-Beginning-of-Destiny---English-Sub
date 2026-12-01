@@ -8,6 +8,9 @@ take a bunch of screen shots to make wall
 
 <img width="1195" height="682" alt="image" src="https://github.com/user-attachments/assets/d9d2aed2-ea4c-428c-90cf-ac9f6c5f8400" />
 
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/16b4a694-c304-42f2-aa72-7e83de7bb0a7" />
+
+
 
 translations may be rough at some points due to limitations, particualy text choice
 
