@@ -14,7 +14,7 @@ please report if any bugs are found I may fix them (even translation ones if the
 
 There are two versions of the game in English, during the creation of my sub another English version was made, a NoNpDrm copy of the game is required for it, though in theory my copy could be a substitute for that (I have not tested that) it is a script which edits the games files
 
-The main differences boil down to that one probably having better translations, (I am aware that mine often misgenders people), mine having a edited things (eg title screen) 
+The main differences boil down to that one probably having better translations, (I am aware that mine often misgenders people), mine having a edited things (eg title screen) and the quick start is only for my version, for setup instructions see all the stuff on the link
 
 I will not deny that both use ai, though they use it for the full thing, I am dumb enough to spend 2.5 months doing stuff
 
@@ -67,7 +67,13 @@ Download the firmware (yes all 3, sometimes browsers can complain about the down
 Press the files button in the top corner and a dropdown menu will come up, press "Install Firmware (.PUP)" and pick the firmware just downloaded (do this for each of the files)
 
 ### 3. Installing the game
-Download the zip (https://drive.google.com/drive/folders/11vklgX9aFZlkR2JnBRPTcvlp6vYkkdAT?usp=sharing, assuming I remembered to do all the uploads correctly)
+Download the zip:
+
+https://drive.google.com/drive/folders/11vklgX9aFZlkR2JnBRPTcvlp6vYkkdAT?usp=sharing
+
+or
+
+https://mega.nz/file/9EpjGL7L#HInCE4iGu2Has8xIqQMlz_Ah-YyT1Gw5pnKVqhL6SyM
 
 Press the files button in the top corner
 A dropdown menu will come up, press "Install Archive (.zip/.vpk/.vci)" and chose the zip which was downloaded
