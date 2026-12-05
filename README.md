@@ -26,7 +26,7 @@ The main differences boil down to that one probably having better translations, 
 
 I will not deny that both use ai, though they use it for the full thing, I am dumb enough to spend 2.5 months doing stuff
 
-https://gbatemp.net/threads/owari-no-seraph-seraph-of-the-end-pcsg00728-english-translation-patch.686402/
+https://gbatemp.net/threads/owari-no-seraph-seraph-of-the-end-pcsg00728-english-translation-patch.686402/ (patch, bring your own NoNpDrm)
 
 Mine:
 
